@@ -1,17 +1,19 @@
 Comparisons
 ===========
 
-Repository                          | License  | Updated | Travis example | Depends on    | Contributors,Forks | Use?
+Repository                          | License  | Updated | Travis example | Depends on    | C,F | Use?
 ----------------------------------- | -------- | ------- | -------------- | ------------- | ---- | -----
-[Shougo/vesting]                    | MIT      | 2014-06 | **No**         |               | 1,1  | *Probably not*
-[biskark/vim-ultimate-test-utility] | MIT      | 2013-09 | **No**         |               | 1,0  |
+[Shougo/vesting]                    | MIT      | 2014-06 | **No**         |               | 1,1  | *Doubtful*
+[biskark/vim-ultimate-test-utility] | MIT      | 2013-09 | **No**         |               | 1,0  | *Doubtful*
 [dsummersl/vimunit]                 | **None** | 2013-08 | **No**         | **Bash**      | 2,2  | **No**
-[google/vroom]                      | Apache 2 | 2014-03 | **No**         | **Python**    | 5,10 | *Probably not*
-[h1mesuke/vim-unittest]             | MIT      | 2012-04 | **No**         | **Bash**      | 1,0  |
+[google/vroom]                      | Apache 2 | 2014-03 | **No**         | **Python**    | 5,10 | *Doubtful*
+[h1mesuke/vim-unittest]             | MIT      | 2012-04 | **No**         | **Bash**      | 1,0  | *Doubtful*
 [inkarkat/runVimTests]              | Vim      | 2014-01 | **No**         | Bash/Batch    | 2,3  | **No**
-[junegunn/vader.vim]                | MIT      | 2014-05 | Yes            |               | 1,3  |
-[kana/vim-vspec]                    | MIT      | 2014-04 | Yes            | **Ruby/Bash** | 2,5  |
+[junegunn/vader.vim]                | MIT      | 2014-05 | Yes            |               | 1,3  | *Possibly*
+[kana/vim-vspec]                    | MIT      | 2014-04 | Yes            | **Ruby/Bash** | 2,5  | *Possibly*
 [tomtom/spec_vim]                   | **GPL**  | 2013-01 | **No**         |               | 1,0  | **No**
+
+C: Contributors, F: Forks
 
 Frameworks
 ==========
@@ -38,11 +40,11 @@ Interface is absurdly verbose and quite unpleasant to use. 2-4 files for *each* 
 
 vader
 -----
-Obnoxiously verbose and obtuse syntax. Roll your own Travis CI script.
+Obnoxiously verbose and obtuse syntax. Roll your own Travis CI script. This seems like the most promising option, were it not for the bizarre syntax.
 
 vim-vimspec
 -----------
-Breaks vimlint since as it uses `.vim` extensions while not truly being Vimscript. Its usage of Ruby is quite obnoxious; I don't want to install packages globally! Additionally, it doesn't work out of the box and yields a totally useless error message.
+Breaks vimlint since as it uses `.vim` extensions while not truly being Vimscript. Its usage of Ruby is quite obnoxious; I don't want to install packages globally! Additionally, it doesn't work out of the box and yields a totally useless error message. Dumb subdirectory for tests (`t/`).
 
 spec_vim
 --------
