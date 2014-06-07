@@ -28,7 +28,7 @@ No license means no legal right to use or modify. Requires MSYS on Windows.
 
 vroom
 -----
-Requires contributors sign CLA, yet it has the most contributors (presumably all work for Google.)
+Requires contributors sign CLA, yet it has the most contributors (presumably all work for Google.) Requires a heinous amount of boilerplate per test. Each test must be in its own file. Each assertion requires at least two lines of code.
 
 vim-unittest
 ------------
