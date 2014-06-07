@@ -28,7 +28,7 @@ No license means no legal right to use or modify. Requires MSYS on Windows.
 
 vroom
 -----
-Requires contributors sign CLA, yet it has the most contributors (presumably all work for Google.) Requires a heinous amount of boilerplate per test. Each test must be in its own file. Each assertion requires at least two lines of code. The literate style is quite readable.
+Requires contributors sign CLA, yet it has the most contributors. Requires a huge amount of boilerplate per test. Each test must be in its own file. Each assertion requires at least two lines of code. The literate style is quite readable.
 
 vim-unittest
 ------------
@@ -36,15 +36,15 @@ Requires MSYS on Windows due to requiring Bash. No updates in two years.
 
 runVimTests
 -----------
-Interface is absurdly verbose and quite unpleasant to use. 2-4 files for *each* test.
+Interface is verbose and unpleasant to use. 2-4 files for *each* test.
 
 vader
 -----
-Obnoxiously verbose and obtuse syntax. Roll your own Travis CI script. This seems like the most promising option, were it not for the bizarre syntax.
+Verbose and obtuse syntax.
 
 vim-vimspec
 -----------
-Breaks vimlint since as it uses `.vim` extensions while not truly being Vimscript. Its usage of Ruby is quite obnoxious; I don't want to install packages globally! Additionally, it doesn't work out of the box and yields a totally useless error message. Dumb subdirectory for tests (`t/`).
+Breaks vimlint since as it uses `.vim` extensions while not truly being Vimscript. Its prescribed usage of Ruby is annoying; I don't want to install packages globally. Additionally, it didn't work out of the box and yielded a series of useless error message. Weird subdirectory name for tests (`t/`).
 
 spec_vim
 --------
