@@ -1,17 +1,17 @@
 Comparisons
 ===========
 
-Repository                          | License  | Updated | Travis example | Depends on    | C,F | Use?
+Repository                          | License  | Updated | Travis example | Test runner   | C,F | Use?
 ----------------------------------- | -------- | ------- | -------------- | ------------- | ---- | -----
-[Shougo/vesting]                    | MIT      | 2014-06 | **No**         |               | 1,1  | *Doubtful*
-[biskark/vim-ultimate-test-utility] | MIT      | 2013-09 | **No**         |               | 1,0  | *Doubtful*
-[dsummersl/vimunit]                 | **None** | 2013-08 | **No**         | **Bash**      | 2,2  | **No**
+[Shougo/vesting]                    | MIT      | 2014-06 | **No**         | ?             | 1,1  | *Doubtful*
+[biskark/vim-ultimate-test-utility] | MIT      | 2013-09 | **No**         | ?             | 1,0  | *Doubtful*
+[dsummersl/vimunit]                 | **None** | 2013-08 | **No**         | *Bash*        | 2,2  | **No**
 [google/vroom]                      | Apache 2 | 2014-03 | **No**         | **Python**    | 5,10 | *Doubtful*
-[h1mesuke/vim-unittest]             | MIT      | 2012-04 | **No**         | **Bash**      | 1,0  | *Doubtful*
+[h1mesuke/vim-unittest]             | MIT      | 2012-04 | **No**         | *Bash*        | 1,0  | *Doubtful*
 [inkarkat/runVimTests]              | Vim      | 2014-01 | **No**         | Bash/Batch    | 2,3  | **No**
-[junegunn/vader.vim]                | MIT      | 2014-05 | Yes            |               | 1,3  | *Possibly*
-[kana/vim-vspec]                    | MIT      | 2014-04 | Yes            | **Ruby/Bash** | 2,5  | *Possibly*
-[tomtom/spec_vim]                   | **GPL**  | 2013-01 | **No**         |               | 1,0  | **No**
+[junegunn/vader.vim]                | MIT      | 2014-05 | Yes            | ?             | 1,3  | *Possibly*
+[kana/vim-vspec]                    | MIT      | 2014-04 | Yes            | **Ruby**/*Bash* | 2,5  | *Possibly*
+[tomtom/spec_vim]                   | **GPL**  | 2013-01 | **No**         | ?             | 1,0  | **No**
 
 C: Contributors, F: Forks
 
