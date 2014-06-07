@@ -1,9 +1,24 @@
+Comparisons
+===========
+
+Repository                          | License  | Updated | Travis example | Depends on    | Contributors,Forks | Use?
+----------------------------------- | -------- | ------- | -------------- | ------------- | ---- | -----
+[Shougo/vesting]                    | MIT      | 2014-06 | **No**         |               | 1,1  | *Probably not*
+[biskark/vim-ultimate-test-utility] | MIT      | 2013-09 | **No**         |               | 1,0  |
+[dsummersl/vimunit]                 | **None** | 2013-08 | **No**         | **Bash**      | 2,2  | **No**
+[google/vroom]                      | Apache 2 | 2014-03 | **No**         | **Python**    | 5,10 | *Probably not*
+[h1mesuke/vim-unittest]             | MIT      | 2012-04 | **No**         | **Bash**      | 1,0  |
+[inkarkat/runVimTests]              | Vim      | 2014-01 | **No**         | Bash/Batch    | 2,3  | **No**
+[junegunn/vader.vim]                | MIT      | 2014-05 | Yes            |               | 1,3  |
+[kana/vim-vspec]                    | MIT      | 2014-04 | Yes            | **Ruby/Bash** | 2,5  |
+[tomtom/spec_vim]                   | **GPL**  | 2013-01 | **No**         |               | 1,0  | **No**
+
 Frameworks
 ==========
 
 vesting
 --------
-Little to no documentation. Pure Vimscript.
+Little to no documentation. Pure Vimscript, which is bad.
 
 vimunit
 -------
@@ -11,7 +26,7 @@ No license means no legal right to use or modify. Requires MSYS on Windows.
 
 vroom
 -----
-Requires contributers sign CLA, which means no contributors.
+Requires contributors sign CLA, yet it has the most contributors (presumably all work for Google.)
 
 vim-unittest
 ------------
@@ -32,22 +47,6 @@ Breaks vimlint since as it uses `.vim` extensions while not truly being Vimscrip
 spec_vim
 --------
 Too lazy to figure out the implications of GPL-licensed dependency. Ambiguous what version of GPL it uses: links to GPLv3+ but states GPL which may mean *any* version of GPL.
-
-Comparisons
-===========
-
-Repository                          | License     | Updated    | Travis example | Depends on    | Use?
------------------------------------ | ----------- | ---------- | -------------- | ------------- | -------
-[Shougo/vesting]                    | MIT         | 2014-06-02 | **No**         |               | 
-[biskark/vim-ultimate-test-utility] | MIT         | 2013-09-18 | **No**         |               |
-[dsummersl/vimunit]                 | **None**    | 2013-08-29 | **No**         | **Bash**      | **No**
-[google/vroom]                      | Apache 2.0  | 2014-03-26 | **No**         | **Python**    | *Probably not*
-[h1mesuke/vim-unittest]             | MIT         | 2012-04-01 | **No**         | **Bash**      | 
-[inkarkat/runVimTests]              | Vim License | 2014-01-29 | **No**         | Bash/Batch    | **No**
-[junegunn/vader.vim]                | MIT         | 2014-05-14 | Yes            |               | 
-[kana/vim-vspec]                    | MIT         | 2014-04-12 | Yes            | **Ruby/Bash** | 
-[tomtom/spec_vim]                   | **GPLv?**   | 2013-01-20 | **No**         |               | **No**
-
 
 [Shougo/vesting]: https://github.com/Shougo/vesting
 [biskark/vim-ultimate-test-utility]: https://github.com/biskark/vim-ultimate-test-utility
