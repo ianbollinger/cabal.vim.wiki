@@ -1,6 +1,7 @@
 Name                           | Bundle     | License      | Updated         | Requires              | Superseded by
 ------------------------------ | ---------- | ------------ | --------------- | --------------------- | -------------
   [alex.vim]                   |   yes      |   **none**   |   **2010-03**   |                       | ?
+  [cumino]                     |   yes      |   MIT        |   **2012-10**   | Python, Tmux          | ?
 ~~[ghci-vim]~~                 | ~~yes~~    | ~~**none**~~ | ~~**2011-08**~~ | ~~GHC, vimproc~~      | [ghcmod-vim]
   [ghcmod-vim]                 |   yes      |   BSD3       |     2014-05     | GHC, ghc-mod, vimproc |
   [happy.vim]                  |   yes      |   **none**   |     2010-03     |                       | ?
@@ -18,6 +19,7 @@ Name                           | Bundle     | License      | Updated         | R
   [lushtags]                   |   yes      |   MIT        |     2013-12     |   [Tagbar]            |
   [neco-ghc]                   |   yes      |   BSD3       |     2014-04     |                       |
   [mbbx6spp/vim-haskell-cabal] |   yes      | **sort of**  |   **2011-11**   | cabal, nerdtree       | ?
+  [repl.vim]                   |   yes      |   **none**   |   **2011-08**   | GHC                   | ?
   [SHIM]                       |   yes      |   GPLv3      |     2013-06     |   GHC, Ruby           |
   [syntastic]                  |   yes      |   WTFPL      |     2014-06     | GHC, ghc-mod, [hdevtools], HLint, Cabal, scan |
   [vim-addon-haskell]          |   yes      |   **none**   |   **2012-10**   |                       | (legally) [cabal.vim] + [ghcmod-vim]
@@ -30,6 +32,7 @@ Name                           | Bundle     | License      | Updated         | R
 
 [alex.vim]: https://github.com/vim-scripts/alex.vim
 [cabal.vim]: https://github.com/ianbollinger/cabal.vim
+[cumino]: https://github.com/adinapoli/cumino
 [ghci-vim]: https://github.com/eagletmt/ghci-vim
 [ghcmod-vim]: https://github.com/eagletmt/ghcmod-vim
 [happy.vim]: https://github.com/vim-scripts/happy.vim
@@ -48,6 +51,7 @@ Name                           | Bundle     | License      | Updated         | R
 [lushtags]: https://github.com/bitc/lushtags
 [mbbx6spp/vim-haskell-cabal]: https://github.com/mbbx6spp/vim-haskell-cabal
 [neco-ghc]: https://github.com/eagletmt/neco-ghc
+[repl.vim]: https://github.com/ujihisa/repl.vim
 [SHIM]: https://github.com/vim-scripts/Superior-Haskell-Interaction-Mode-SHIM
 [syntastic]: https://github.com/scrooloose/syntastic
 [Tagbar]: http://majutsushi.github.com/tagbar/
@@ -58,4 +62,3 @@ Name                           | Bundle     | License      | Updated         | R
 [vim-hoogle]: https://github.com/Twinside/vim-hoogle
 [vim-syntax-haskell-cabal]: https://github.com/Twinside/vim-syntax-haskell-cabal
 [vim2hs]: https://github.com/dag/vim2hs
-
