@@ -7,7 +7,7 @@ Bundle name           | License      | Updated            | Requires            
 [lushtags]            |   MIT        |     2013-12-27     |   [Tagbar]            |
 [neco-ghc]            |   BSD3       |     2014-04-09     |                       |
 [SHIM]                |   GPLv3      |     2013-06-20     |   GHC, Ruby           |
-[vim-addon-haskell]   |   **none**   |   **2012-10-22**   |                       | (legally) cabal.vim
+[vim-addon-haskell]   |   **none**   |   **2012-10-22**   |                       | (legally) [cabal.vim] + [ghc-mod]
 [vim-haskellConceal]  |   **none**   |     2014-05-18     |                       | ?
 [vim-haskellFold]     |   **none**   |     2014-05-17     |                       | ?
 [vim-hdevtools]       |   **none**   |   **2012-12-29**   | GHC, **[hdevtools]**  | (legally) [ghcmod-vim]
@@ -37,5 +37,6 @@ Bundle name           | License      | Updated            | Requires            
 [vim2hs]: https://github.com/dag/vim2hs
 [haskell-vim-now]: https://github.com/begriffs/haskell-vim-now/
 
+[cabal.vim]: https://github.com/ianbollinger/cabal.vim
 [hdevtools]: http://hackage.haskell.org/package/hdevtools
 [Tagbar]: http://majutsushi.github.com/tagbar/
