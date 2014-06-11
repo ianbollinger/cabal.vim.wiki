@@ -19,6 +19,7 @@ Name                           | Bundle     | License      | Updated         | R
   [indenthaskell.vim]          |   yes      |   **none**   |   **2007-07**   |                           | ?
   [lushtags]                   |   yes      |   MIT        |     2013-12     |   [Tagbar]                |
   [neco-ghc]                   |   yes      |   BSD3       |     2014-04     |                           |
+  [neosnippet-snippets]        |   yes      |   **none**   |     2014-06     |   neosnippet              |
   [nerdcommenter]              |   yes      |   WTFPL      |     2013-01     |                           |
   [mbbx6spp/vim-haskell-cabal] |   yes      | **sort of**  |   **2011-11**   |   cabal, nerdtree         | ?
   [repl.vim]                   |   yes      |   **none**   |   **2011-08**   |   GHC                     | ?
@@ -31,6 +32,7 @@ Name                           | Bundle     | License      | Updated         | R
   [vim-haskellFold]            |   yes      |   BSD3?      |     2014-05     |                           |
   [vim-hdevtools]              |   yes      |   **none**   |   **2012-12**   | GHC, **[hdevtools]**      | (legally) [ghcmod-vim]
   [vim-hsimport]               |   yes      |   BSD3       |     2014-04     | **[hdevtools]**, hsimport |
+  [vim-snippets]               |   yes      |   MIT        |     2014-06     | Ultisnips or snipmate or neosnippet |
   [vim-syntax-haskell-cabal]   |   yes      |   **none**   |     2012-01     |                           | (legally) [Hasksyn], [cabal.vim]
   [vim2hs]                     |   yes      |   **none**   |     2014-04     |                           | (legally) [Hasksyn]
 
@@ -56,6 +58,7 @@ Name                           | Bundle     | License      | Updated         | R
 [lushtags]: https://github.com/bitc/lushtags
 [mbbx6spp/vim-haskell-cabal]: https://github.com/mbbx6spp/vim-haskell-cabal
 [neco-ghc]: https://github.com/eagletmt/neco-ghc
+[neosnippet-snippets]: https://github.com/Shougo/neosnippet-snippets
 [nerdcommenter]: https://github.com/scrooloose/nerdcommenter
 [repl.vim]: https://github.com/ujihisa/repl.vim
 [SHIM]: https://github.com/vim-scripts/Superior-Haskell-Interaction-Mode-SHIM
@@ -68,5 +71,6 @@ Name                           | Bundle     | License      | Updated         | R
 [vim-haskellFold]: https://github.com/Twinside/vim-haskellFold
 [vim-hdevtools]: https://github.com/bitc/vim-hdevtools
 [vim-hsimport]: https://github.com/dan-t/vim-hsimport
+[vim-snippets]: https://github.com/honza/vim-snippets
 [vim-syntax-haskell-cabal]: https://github.com/Twinside/vim-syntax-haskell-cabal
 [vim2hs]: https://github.com/dag/vim2hs
