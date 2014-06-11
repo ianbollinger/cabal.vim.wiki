@@ -4,26 +4,38 @@ General/other
 Name                         | License | Updated  | Type              | Requires                  | Superseded by
 ---------------------------- | ------- | -------- | ----------------- | ------------------------- | -------------
 [Haskell-Cuteness]           | **no**  | **2009** |                   |                           | ?
-[haskellmode-vim]            | **no**  |   2014   |                   | GHC, Wget                 | (legally) [Hasksyn]
-[hasksyn]                    | BSD3    |   2013   |                   |                           |
+[haskellmode-vim]            | **no**  |   2014   | General           | GHC, Wget                 | (legally) [Hasksyn]
 [nerdcommenter]              | WTFPL   |   2013   |                   |                           |
-[mbbx6spp/vim-haskell-cabal] | **no?** | **2011** |                   | cabal, NERDTree           | ?
-[SHIM]                       | GPLv3   |   2013   |                   | GHC, Ruby                 |
-[Syntastic]                  | WTFPL   |   2014   |                   | ghc-mod, [hdevtools], HLint, Cabal, scan |
+[mbbx6spp/vim-haskell-cabal] | **not legitimate** | **2011** |        | cabal, NERDTree           | ?
+[Syntastic]                  | WTFPL   |   2014   | Syntax checking   | ghc-mod, [hdevtools], HLint, Cabal, scan |
 [vim-addon-haskell]          | **no**  | **2012** |                   |                           | (legally) [cabal.vim] + [ghcmod-vim]
 [vim-haskellConceal]         | BSD3?   |   2014   |                   |                           |
 [vim-haskellFold]            | BSD3?   |   2014   | Folding (Haskell) |                           |
-[vim2hs]                     | **no**  |   2014   |                   |                           | (legally) [Hasksyn]
+[vim2hs]                     | **no**  |   2014   | General           |                           | (legally) [Hasksyn]
+
+Syntax highlighting
+===================
+Name                         | License | Updated  | Type           | Superseded by
+---------------------------- | ------- | -------- | -------------- | ----------------------------------
+[alex.vim]                   | **no**  | **2010** | Alex           | ?
+[happy.vim]                  | **no**  | **2010** | Happy          | ?
+[hasksyn]                    | BSD3    |   2013   | Cabal, Haskell |
+[haskell.vim--Dusek]         | **no**  | **2009** | Haskell        | (legally) [Hasksyn]
+[Haskell-Highlight-Enhanced] | **no**  | **2010** | Haskell        | (legally) [Hasksyn]
+[haskell_syntax.vim]         | **no**  |   2013   | Haskell        | (legally) [Hasksyn]
+[vim-syntax-haskell-cabal]   | **no**  | **2012** | Cabal          | (legally) [Hasksyn] or [cabal.vim]
+[vim2hs]                     | **no**  |   2014   | Cabal, Cabal Config, Haskell, Heist, JMacro, Literate Haskell | (legally) [Hasksyn]
 
 Tool integration
 ================
 Name                  | License | Updated  | Tool        | Requires     | Superseded by
---------------------- | ------- | -------- | ----------- | ------------ | -------------
+--------------------- | ------- | -------- | ----------- | ------------ | ----------------------
 [cumino]              | MIT     | **2012** | GHCi        | Python, Tmux | ?
 [dan-t/vim-hoogle]    | BSD3    |   2013   | Hoogle      |              |
 [ghcmod-vim]          | BSD3    |   2014   | ghc-mod     | [vimproc]    |
 [lushtags]            | MIT     |   2013   | lushtags    | [Tagbar]     |
-[repl.vim]            | **no**  | **2011** | GHCi        | GHC          | ?
+[repl.vim]            | **no**  | **2011** | GHCi        |              | ?
+[SHIM]                | GPLv3   |   2013   | GHCi        | Ruby         |
 [Twinside/vim-hoogle] | BDD3?   |   2013   | Hoogle      |              |
 [vim-hdevtools]       | **no**  | **2012** | [hdevtools] |              | (legally) [ghcmod-vim]
 [vim-hsimport]        | BSD3    |   2014   | [hsimport]  |              |
@@ -31,10 +43,12 @@ Name                  | License | Updated  | Tool        | Requires     | Supers
 Haskell autoindentation
 =======================
 Name                    | License | Updated  | Superseded by
------------------------ | ------- | -------- | ------------------------
-[haskell.vim--lilydjwg] | **no**  |   2013   | (legally) [Hasksyn] or ?
-[indenthaskell.vim]     | **no**  | **2007** | ?
+----------------------- | ------- | -------- | ---------------------------------------------
+[haskell.vim--lilydjwg] | **no**  |   2013   | (legally) [Hasksyn] or [vim-filetype-haskell]
+[hasksyn]               | BSD3    |   2013   |
+[indenthaskell.vim]     | **no**  | **2007** | (legally) [Hasksyn] or [vim-filetype-haskell]
 [vim-filetype-haskell]  | MIT     | **2011** |
+[vim2hs]                | **no**  |   2014   | (legally) [Hasksyn] or [vim-filetype-haskell]
 
 Haskell autocompletion
 ======================
@@ -42,24 +56,13 @@ Name       | License | Updated | Requires
 ---------- | ------- | ------- | ------------------------------------------------------
 [neco-ghc] | BSD3    | 2014    | ghc-mod, neocomplete or neocomplcache or YouCompleteMe
 
-Syntax highlighting
-===================
-Name                         | License | Updated  | Type    | Superseded by
----------------------------- | ------- | -------- | ------- | -------------
-[alex.vim]                   | **no**  | **2010** | Alex    | ?
-[happy.vim]                  | **no**  | **2010** | Happy   | ?
-[haskell.vim--Dusek]         | **no**  | **2009** | Haskell | (legally) [Hasksyn]
-[Haskell-Highlight-Enhanced] | **no**  | **2010** | Haskell | (legally) [Hasksyn]
-[haskell_syntax.vim]         | **no**  |   2013   | Haskell | (legally) [Hasksyn]
-[vim-syntax-haskell-cabal]   | **no**  | **2012** | Cabal   | (legally) [Hasksyn] or [cabal.vim]
-
 Haskell code snippets
 =====================
-Name                         | License | Updated  | Requires
----------------------------- | ------- | -------- | -----------------------------------
-[neosnippet-snippets]        | **no**  |   2014   | neosnippet
-[vim-snippets]               | MIT     |   2014   | Ultisnips or snipmate or neosnippet
-[xptemplate]                 | **no**  |   2014   |
+Name                  | License | Updated  | Requires
+--------------------- | ------- | -------- | -----------------------------------
+[neosnippet-snippets] | **no**  |   2014   | neosnippet
+[vim-snippets]        | MIT     |   2014   | Ultisnips or snipmate or neosnippet
+[xptemplate]          | **no**  |   2014   |
 
 Obsolete
 ========
