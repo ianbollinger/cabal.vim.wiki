@@ -98,6 +98,7 @@ Footnotes
 [cabal.vim]: https://github.com/ianbollinger/cabal.vim
 [cumino]: https://github.com/adinapoli/cumino
 [dan-t/vim-hoogle]: https://github.com/dan-t/vim-hoogle
+[ghc-mod]: http://hackage.haskell.org/package/ghc-mod
 [ghci-vim]: https://github.com/eagletmt/ghci-vim
 [ghcmod-vim]: https://github.com/eagletmt/ghcmod-vim
 [happy.vim]: https://github.com/vim-scripts/happy.vim
