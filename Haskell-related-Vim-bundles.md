@@ -91,7 +91,9 @@ Name        | License | Updated  | Requires
 Footnotes
 =========
 *: Asked author to clarify what terms their bundle is licensed under. Awaiting a response.
+
 †: The bundle author claims that the bundles are licensed under BSD3 but refuses to add the license to the source repository. Perhaps he'd accept a pull request?
+
 ‡: The author licenses her contributions under the 3-clause BSD license, but since it is a fork of an unlicensed repository, neither she nor anyone else has the legal right to use or modify the code.
 
 [alex.vim]: https://github.com/vim-scripts/alex.vim
