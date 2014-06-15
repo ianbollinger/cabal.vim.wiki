@@ -4,7 +4,7 @@ General/other
 Name                         | License | Updated  | Type              | Requires                  | Superseded by
 ---------------------------- | ------- | -------- | ----------------- | ------------------------- | -------------
 [Haskell-Cuteness]           | **no**  | **2009** |                   |                           | ?
-[haskellmode-vim]            | **no**  |   2014   | General           | GHC, Wget                 | (legally) [Hasksyn]
+[haskellmode-vim]            | **no**  |   2014   | General           | GHC, Wget                 | (legally) [Hasksyn] + [ghcmod-vim]
 [nerdcommenter]              | WTFPL   |   2013   |                   |                           |
 [mbbx6spp/vim-haskell-cabal] | **not legitimate** | **2011** |        | cabal, NERDTree           | ?
 [Syntastic]                  | WTFPL   |   2014   | Syntax checking   | ghc-mod, [hdevtools], HLint, Cabal, scan |
@@ -24,6 +24,7 @@ Name                         | License | Updated  | Type           | Superseded 
 [Haskell-Highlight-Enhanced] | **no**  | **2010** | Haskell        | (legally) [Hasksyn]
 [haskell_syntax.vim]         | **no**  |   2013   | Haskell        | (legally) [Hasksyn]
 [vim-syntax-haskell-cabal]   | **no**  | **2012** | Cabal          | (legally) [Hasksyn] or [cabal.vim]
+[vim-syntax-shakespeare]     | **no**  | **2014** | Cassius, Hamlet, Julius, Lucius |
 [vim2hs]                     | **no**  |   2014   | Cabal, Cabal Config, Haskell, Heist, JMacro, Literate Haskell | (legally) [Hasksyn]
 
 Tool integration
@@ -124,5 +125,6 @@ Name        | License | Updated  | Requires
 [vim-hsimport]: https://github.com/dan-t/vim-hsimport
 [vim-snippets]: https://github.com/honza/vim-snippets
 [vim-syntax-haskell-cabal]: https://github.com/Twinside/vim-syntax-haskell-cabal
+[vim-syntax-shakespeare]: https://github.com/pbrisbin/vim-syntax-shakespeare
 [vim2hs]: https://github.com/dag/vim2hs
 [vimproc]: https://github.com/Shougo/vimproc.vim
