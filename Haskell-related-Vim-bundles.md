@@ -6,7 +6,7 @@ Name                         | License  | Updated  | Type          | Requires   
 [Haskell-Cuteness]           | **no**   | **2009** |               |                           | ?
 [haskellmode-vim]            | **no\*** |   2014   | General       | GHC, Wget                 | (legally) [Hasksyn] + [ghcmod-vim]
 [nerdcommenter]              | WTFPL    |   2013   |               |                           |
-[mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |               | cabal, NERDTree           | ?
+[mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |               | cabal, [nerdtree]         | ?
 [Syntastic]                  | WTFPL    |   2014   | Syntax check  | ghc-mod, [hdevtools], HLint, Cabal, scan |
 [vim-addon-haskell]          | **no**   | **2012** |               |                           | (legally) [cabal.vim] + [ghcmod-vim]
 [vim-haskellConceal]         | BSD3†    |   2014   |               |                           |
@@ -120,6 +120,7 @@ Footnotes
 [neco-ghc]: https://github.com/eagletmt/neco-ghc
 [neosnippet-snippets]: https://github.com/Shougo/neosnippet-snippets
 [nerdcommenter]: https://github.com/scrooloose/nerdcommenter
+[nerdtree]: https://github.com/scrooloose/nerdtree
 [repl.vim]: https://github.com/ujihisa/repl.vim
 [SHIM]: https://github.com/vim-scripts/Superior-Haskell-Interaction-Mode-SHIM
 [Syntastic]: https://github.com/scrooloose/syntastic
