@@ -84,9 +84,13 @@ Haskell utilities used by bundles
 
 Name        | License | Updated  | Requires
 ----------- | ------- | -------- | ------------
-[ghc-mod]   | BSD3    |   2014   | GHC, Cabal
+[ghc-mod]   | BSD3    |   2014   | GHC
+[Hoogle]    | BSD3    |   2014   |
+[HLint]     | BSD3    |   2014   |
 [hdevtools] | MIT     | **2012** | GHC
-[hsimport]  | BSD3    |   2014   |
+[hsimport]  | BSD3    |   2014   | ?
+[pointfree] | MIT\*\* |   2014   |
+[pointful]  | BSD3    | **2009** |
 
 Footnotes
 =========
@@ -95,6 +99,8 @@ Footnotes
 †: The bundle author claims that the bundles are licensed under BSD3 but refuses to add the license to the source repository. Perhaps he'd accept a pull request?
 
 ‡: The author licenses her contributions under the 3-clause BSD license, but it is a fork of unlicensed code.
+
+**: Package description should be updated to reflect this.
 
 [alex.vim]: https://github.com/vim-scripts/alex.vim
 [cabal.vim]: https://github.com/ianbollinger/cabal.vim
@@ -124,6 +130,8 @@ Footnotes
 [neosnippet-snippets]: https://github.com/Shougo/neosnippet-snippets
 [nerdcommenter]: https://github.com/scrooloose/nerdcommenter
 [nerdtree]: https://github.com/scrooloose/nerdtree
+[pointfree]: http://hackage.haskell.org/package/pointfree
+[pointful]: http://hackage.haskell.org/package/pointful
 [repl.vim]: https://github.com/ujihisa/repl.vim
 [SHIM]: https://github.com/vim-scripts/Superior-Haskell-Interaction-Mode-SHIM
 [Syntastic]: https://github.com/scrooloose/syntastic
