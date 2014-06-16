@@ -82,19 +82,19 @@ Name              | License | Updated | Requires
 Haskell utilities used by bundles
 =================================
 
-Name              | License | Updated  | Requires
------------------ | ------- | -------- | ------------
-[codex]           | ?       |   ?      | ?
-[ghc-mod]         | BSD3    |   2014   | GHC
-[hasktags]        | ?       |   ?      | ?
-[Hoogle]          | BSD3    |   2014   |
-[HLint]           | BSD3    |   2014   |
-[hdevtools]       | MIT     | **2012** | GHC
-[hsimport]        | BSD3    |   2014   | ?
-[lushtags]        | ?       |   ?      | ?
-[pointfree]       | MIT\*\* |   2014   |
-[pointful]        | BSD3    | **2009** |
-[stylish-haskell] | ?       | ?        | ?
+Name              | License    | Updated  | Requires
+----------------- | ---------- | -------- | ------------
+[codex]           | Apache-2.0 |   2014   |
+[ghc-mod]         | BSD3       |   2014   | GHC
+[hasktags]        | BSD3       |   2014   |
+[Hoogle]          | BSD3       |   2014   |
+[HLint]           | BSD3       |   2014   |
+[hdevtools]       | MIT        | **2012** | GHC
+[hsimport]        | BSD3       |   2014   | ?
+[lushtags]        | MIT        |   2011   |
+[pointfree]       | MIT\*\*    |   2014   |
+[pointful]        | BSD3       | **2009** |
+[stylish-haskell] | BSD3       |   2012   |
 
 Footnotes
 =========
@@ -123,6 +123,7 @@ Footnotes
 [haskell_syntax.vim]: https://github.com/urso/haskell_syntax.vim
 [haskellmode-vim]: https://github.com/lukerandall/haskellmode-vim
 [hasksyn]: https://github.com/travitch/hasksyn
+[hasktags]: http://hackage.haskell.org/package/hasktags
 [hdevtools]: http://hackage.haskell.org/package/hdevtools
 [hlint]: http://hackage.haskell.org/package/hlint
 [hlint.vim]: https://github.com/dag/hlint
@@ -140,6 +141,7 @@ Footnotes
 [pointful]: http://hackage.haskell.org/package/pointful
 [repl.vim]: https://github.com/ujihisa/repl.vim
 [SHIM]: https://github.com/vim-scripts/Superior-Haskell-Interaction-Mode-SHIM
+[stylish-haskell]: http://hackage.haskell.org/package/stylish-haskell
 [Syntastic]: https://github.com/scrooloose/syntastic
 [Tagbar]: http://majutsushi.github.com/tagbar/
 [Twinside/vim-hoogle]: https://github.com/Twinside/vim-hoogle
