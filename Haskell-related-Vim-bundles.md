@@ -31,11 +31,11 @@ Tool integration
 ================
 Name                  | License  | Updated  | Tool        | Requires     | Superseded by
 --------------------- | -------- | -------- | ----------- | ------------ | ----------------------
-[cumino]              | MIT      | **2012** | GHCi        | Python, Tmux | ?
+[cumino]              | MIT      | **2012** | GHCi        | Python, Tmux |
 [dan-t/vim-hoogle]    | BSD3     |   2013   | Hoogle      |              |
 [ghcmod-vim]          | BSD3     |   2014   | [ghc-mod]   | [vimproc]    |
 [lushtags]            | MIT      |   2013   | lushtags    | [Tagbar]     |
-[repl.vim]            | **no**   | **2011** | GHCi        |              | ?
+[repl.vim]            | **no**   | **2011** | GHCi        |              | (legally) [cumino] or [SHIM]
 [SHIM]                | GPLv3    |   2013   | GHCi        | Ruby         |
 [Twinside/vim-hoogle] | BDD3†    |   2013   | Hoogle      |              |
 [vim-hdevtools]       | **no\*** | **2012** | [hdevtools] |              | (legally) [ghcmod-vim]
