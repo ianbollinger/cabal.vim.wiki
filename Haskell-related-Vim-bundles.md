@@ -94,7 +94,7 @@ Footnotes
 
 †: The bundle author claims that the bundles are licensed under BSD3 but refuses to add the license to the source repository. Perhaps he'd accept a pull request?
 
-‡: The author licenses her contributions under the 3-clause BSD license, but since it is a fork of an unlicensed repository, neither she nor anyone else has the legal right to use or modify the code.
+‡: The author licenses her contributions under the 3-clause BSD license, but it is a fork of unlicensed code.
 
 [alex.vim]: https://github.com/vim-scripts/alex.vim
 [cabal.vim]: https://github.com/ianbollinger/cabal.vim
