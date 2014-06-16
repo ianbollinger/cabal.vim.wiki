@@ -82,15 +82,19 @@ Name              | License | Updated | Requires
 Haskell utilities used by bundles
 =================================
 
-Name        | License | Updated  | Requires
------------ | ------- | -------- | ------------
-[ghc-mod]   | BSD3    |   2014   | GHC
-[Hoogle]    | BSD3    |   2014   |
-[HLint]     | BSD3    |   2014   |
-[hdevtools] | MIT     | **2012** | GHC
-[hsimport]  | BSD3    |   2014   | ?
-[pointfree] | MIT\*\* |   2014   |
-[pointful]  | BSD3    | **2009** |
+Name              | License | Updated  | Requires
+----------------- | ------- | -------- | ------------
+[codex]           | ?       |   ?      | ?
+[ghc-mod]         | BSD3    |   2014   | GHC
+[hasktags]        | ?       |   ?      | ?
+[Hoogle]          | BSD3    |   2014   |
+[HLint]           | BSD3    |   2014   |
+[hdevtools]       | MIT     | **2012** | GHC
+[hsimport]        | BSD3    |   2014   | ?
+[lushtags]        | ?       |   ?      | ?
+[pointfree]       | MIT\*\* |   2014   |
+[pointful]        | BSD3    | **2009** |
+[stylish-haskell] | ?       | ?        | ?
 
 Footnotes
 =========
@@ -104,6 +108,7 @@ Footnotes
 
 [alex.vim]: https://github.com/vim-scripts/alex.vim
 [cabal.vim]: https://github.com/ianbollinger/cabal.vim
+[codex]: http://hackage.haskell.org/package/codex
 [cumino]: https://github.com/adinapoli/cumino
 [dan-t/vim-hoogle]: https://github.com/dan-t/vim-hoogle
 [ghc-mod]: http://hackage.haskell.org/package/ghc-mod
