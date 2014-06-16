@@ -1,17 +1,17 @@
 General/other
 =============
 
-Name                         | License  | Updated  | Type          | Requires                  | Successor
----------------------------- | -------- | -------- | ------------- | ------------------------- | ---------
-[Haskell-Cuteness]           | **no**   | **2009** |               |                           | ?
-[haskellmode-vim]            | **no\*** |   2014   | General       | GHC, Wget                 | (legally) [Hasksyn] + [ghcmod-vim]
-[nerdcommenter]              | WTFPL    |   2013   |               |                           |
-[mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |               | cabal, [nerdtree]         | ?
-[Syntastic]                  | WTFPL    |   2014   | Syntax check  | ghc-mod, [hdevtools], [HLint], cabal, scan |
-[vim-addon-haskell]          | **no**   | **2012** |               |                           | (legally) [cabal.vim] + [ghcmod-vim]
-[vim-haskellConceal]         | BSD3†    |   2014   |               |                           |
-[vim-haskellFold]            | BSD3†    |   2014   | Folding (.hs) |                           |
-[vim2hs]                     | **no\*** |   2014   | General       |                           | (legally) [Hasksyn]
+Name                         | License  | Updated  | Type         | Requires          | Successor
+---------------------------- | -------- | -------- | ------------ | ----------------- | ---------
+[Haskell-Cuteness]           | **no**   | **2009** |              |                   | ?
+[haskellmode-vim]            | **no\*** |   2014   | General      | GHC, Wget         | (legally) [Hasksyn] + [ghcmod-vim]
+[nerdcommenter]              | WTFPL    |   2013   |              |                   |
+[mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |              | cabal, [nerdtree] | ?
+[Syntastic]                  | WTFPL    |   2014   | Syntax check | ghc-mod, [hdevtools], [HLint], cabal, scan |
+[vim-addon-haskell]          | **no**   | **2012** |              |                   | (legally) [cabal.vim] + [ghcmod-vim]
+[vim-haskellConceal]         | BSD3†    |   2014   |              |                   |
+[vim-haskellFold]            | BSD3†    |   2014   | Folding .hs  |                   |
+[vim2hs]                     | **no\*** |   2014   | General      |                   | (legally) [Hasksyn]
 
 Syntax highlighting
 ===================
@@ -24,7 +24,7 @@ Name                         | License  | Updated  | Type           | Superseded
 [Haskell-Highlight-Enhanced] | **no**   | **2010** | Haskell        | (legally) [Hasksyn]
 [haskell_syntax.vim]         | **no**   |   2013   | Haskell        | (legally) [Hasksyn]
 [vim-syntax-haskell-cabal]   | **no**   | **2012** | Cabal          | (legally) [Hasksyn] or [cabal.vim]
-[vim-syntax-shakespeare]     | **no\*** | **2014** | Cassius, Hamlet, Julius, Lucius |
+[vim-syntax-shakespeare]     | MIT      | **2014** | Cassius, Hamlet, Julius, Lucius |
 [vim2hs]                     | **no**   |   2014   | Cabal, Cabal Config, Haskell, Heist, JMacro, Literate Haskell | (legally) [Hasksyn]
 
 Tool integration
@@ -54,8 +54,8 @@ Name                    | License  | Updated  | Superseded by
 Haskell autocompletion
 ======================
 Name       | License | Updated | Requires
----------- | ------- | ------- | ------------------------------------------------------
-[neco-ghc] | BSD3    | 2014    | ghc-mod, neocomplete or neocomplcache or YouCompleteMe
+---------- | ------- | ------- | --------------------------------------------------------
+[neco-ghc] | BSD3    | 2014    | [ghc-mod], neocomplete or neocomplcache or YouCompleteMe
 
 Haskell code snippets
 =====================
