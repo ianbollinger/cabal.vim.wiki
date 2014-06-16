@@ -7,7 +7,7 @@ Name                         | License  | Updated  | Type         | Requires    
 [haskellmode-vim]            | **no\*** |   2014   | General      | GHC, Wget         | (legally) [Hasksyn] + [ghcmod-vim]
 [nerdcommenter]              | WTFPL    |   2013   |              |                   |
 [mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |              | cabal, [nerdtree] | ?
-[Syntastic]                  | WTFPL    |   2014   | Syntax check | ghc-mod, [hdevtools], [HLint], cabal, scan |
+[Syntastic]                  | WTFPL    |   2014   | Syntax check | [ghc-mod], [hdevtools], [HLint], [cabal-install], scan |
 [vim-addon-haskell]          | **no**   | **2012** |              |                   | (legally) [cabal.vim] + [ghcmod-vim]
 [vim-haskellConceal]         | BSD3†    |   2014   |              |                   |
 [vim-haskellFold]            | BSD3†    |   2014   | Folding .hs  |                   |
@@ -32,12 +32,12 @@ Tool integration
 Name                  | License  | Updated  | Tool        | Requires     | Superseded by
 --------------------- | -------- | -------- | ----------- | ------------ | ----------------------
 [cumino]              | MIT      | **2012** | GHCi        | Python, Tmux |
-[dan-t/vim-hoogle]    | BSD3     |   2013   | Hoogle      |              |
+[dan-t/vim-hoogle]    | BSD3     |   2013   | [Hoogle]    |              |
 [ghcmod-vim]          | BSD3     |   2014   | [ghc-mod]   | [vimproc]    |
-[lushtags]            | MIT      |   2013   | lushtags    | [Tagbar]     |
+[lushtags]            | MIT      |   2013   | [lushtags]  | [Tagbar]     |
 [repl.vim]            | **no**   | **2011** | GHCi        |              | (legally) [cumino] or [SHIM]
 [SHIM]                | GPLv3    |   2013   | GHCi        | Ruby         |
-[Twinside/vim-hoogle] | BDD3†    |   2013   | Hoogle      |              |
+[Twinside/vim-hoogle] | BDD3†    |   2013   | [Hoogle]    |              |
 [vim-hdevtools]       | **no\*** | **2012** | [hdevtools] |              | (legally) [ghcmod-vim]
 [vim-hsimport]        | BSD3     |   2014   | [hsimport]  |              |
 
@@ -67,11 +67,11 @@ Name                  | License | Updated  | Requires
 
 Obsolete
 ========
-Name        | Bundle | License | Updated  | Requires       | Superseded by
------------ | ------ | ------- | -------- | -------------- | -------------
-[ghci-vim]  | yes    | **no**  | **2011** | GHC, [vimproc] | [ghcmod-vim]
-[hlint.vim] | yes    | **no**  | **2011** | [HLint]        | [Syntastic]
-[htip]      | yes    | **no**  | **2010** | GHC            | [ghcmod-vim]
+Name        | Bundle | License | Updated  | Requires        | Superseded by
+----------- | ------ | ------- | -------- | --------------- | -------------
+[ghci-vim]  | yes    | **no**  | **2011** | GHCi, [vimproc] | [ghcmod-vim]
+[hlint.vim] | yes    | **no**  | **2011** | [HLint]         | [Syntastic]
+[htip]      | yes    | **no**  | **2010** | GHCi            | [ghcmod-vim]
 
 Non-bundles
 ===========
@@ -121,6 +121,7 @@ Footnotes
 [hdevtools]: http://hackage.haskell.org/package/hdevtools
 [hlint]: http://hackage.haskell.org/package/hlint
 [hlint.vim]: https://github.com/dag/hlint
+[hoogle]: http://hackage.haskell.org/package/hoogle
 [hsimport]: http://hackage.haskell.org/package/hsimport
 [htip]: https://github.com/vim-scripts/htip
 [indenthaskell.vim]: https://github.com/chongli/indenthaskell.vim
