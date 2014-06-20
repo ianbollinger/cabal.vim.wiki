@@ -20,7 +20,7 @@ Name                         | License  | Updated  | Type           | Superseded
 [alex.vim]                   | **no**   | **2010** | Alex           | ?
 [happy.vim]                  | **no**   | **2010** | Happy          | ?
 [hasksyn]                    | BSD3     |   2013   | Cabal, Haskell |
-[haskell-vim]                | **no**   |   2014   | Haskell        | (legally) [Hasksyn]
+[haskell-vim]                | **no\*** |   2014   | Haskell        | (legally) [Hasksyn]
 [haskell.vim--Dusek]         | **no**   | **2009** | Haskell        | (legally) [Hasksyn]
 [Haskell-Highlight-Enhanced] | **no**   | **2010** | Haskell        | (legally) [Hasksyn]
 [haskell_syntax.vim]         | **no**   |   2013   | Haskell        | (legally) [Hasksyn]
@@ -46,7 +46,7 @@ Haskell autoindentation
 =======================
 Name                    | License  | Updated  | Superseded by
 ----------------------- | -------- | -------- | ---------------------------------------------
-[haskell-vim]           | **no**   |   2014   | (legally) [Hasksyn] or [vim-filetype-haskell]
+[haskell-vim]           | **no\*** |   2014   | (legally) [Hasksyn] or [vim-filetype-haskell]
 [haskell.vim--lilydjwg] | **no**   |   2013   | (legally) [Hasksyn] or [vim-filetype-haskell]
 [hasksyn]               | BSD3     |   2013   |
 [indenthaskell.vim]     | **no**   | **2007** | (legally) [Hasksyn] or [vim-filetype-haskell]
