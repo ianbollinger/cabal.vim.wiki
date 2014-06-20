@@ -20,6 +20,7 @@ Name                         | License  | Updated  | Type           | Superseded
 [alex.vim]                   | **no**   | **2010** | Alex           | ?
 [happy.vim]                  | **no**   | **2010** | Happy          | ?
 [hasksyn]                    | BSD3     |   2013   | Cabal, Haskell |
+[haskell-vim]                | **no**   |   2014   | Haskell        | (legally) [Hasksyn]
 [haskell.vim--Dusek]         | **no**   | **2009** | Haskell        | (legally) [Hasksyn]
 [Haskell-Highlight-Enhanced] | **no**   | **2010** | Haskell        | (legally) [Hasksyn]
 [haskell_syntax.vim]         | **no**   |   2013   | Haskell        | (legally) [Hasksyn]
@@ -45,6 +46,7 @@ Haskell autoindentation
 =======================
 Name                    | License  | Updated  | Superseded by
 ----------------------- | -------- | -------- | ---------------------------------------------
+[haskell-vim]           | **no**   |   2014   | (legally) [Hasksyn] or [vim-filetype-haskell]
 [haskell.vim--lilydjwg] | **no**   |   2013   | (legally) [Hasksyn] or [vim-filetype-haskell]
 [hasksyn]               | BSD3     |   2013   |
 [indenthaskell.vim]     | **no**   | **2007** | (legally) [Hasksyn] or [vim-filetype-haskell]
@@ -117,6 +119,7 @@ Footnotes
 [happy.vim]: https://github.com/vim-scripts/happy.vim
 [Haskell-Cuteness]: https://github.com/vim-scripts/Haskell-Cuteness
 [Haskell-Highlight-Enhanced]: https://github.com/vim-scripts/Haskell-Highlight-Enhanced
+[haskell-vim]: https://github.com/raichoo/haskell-vim
 [haskell-vim-now]: https://github.com/begriffs/haskell-vim-now/
 [haskell.vim--Dusek]: https://github.com/vim-scripts/haskell.vim--Dusek
 [haskell.vim--lilydjwg]: https://github.com/vim-scripts/haskell.vim--lilydjwg
