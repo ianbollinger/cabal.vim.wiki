@@ -20,10 +20,10 @@ Name                         | License  | Updated  | Type           | Superseded
 [alex.vim]                   | **no**   | **2010** | Alex           | ?
 [happy.vim]                  | **no**   | **2010** | Happy          | ?
 [hasksyn]                    | BSD3     |   2013   | Cabal, Haskell |
-[haskell-vim]                | **no\*** |   2014   | Haskell        | (legally) [Hasksyn]
-[haskell.vim--Dusek]         | **no**   | **2009** | Haskell        | (legally) [Hasksyn]
-[Haskell-Highlight-Enhanced] | **no**   | **2010** | Haskell        | (legally) [Hasksyn]
-[haskell_syntax.vim]         | **no**   |   2013   | Haskell        | (legally) [Hasksyn]
+[haskell-vim]                | BSD2     |   2014   | Haskell        |
+[haskell.vim--Dusek]         | **no**   | **2009** | Haskell        | (legally) [haskell-vim] or [Hasksyn]
+[Haskell-Highlight-Enhanced] | **no**   | **2010** | Haskell        | (legally) [haskell-vim] or [Hasksyn]
+[haskell_syntax.vim]         | **no**   |   2013   | Haskell        | (legally) [haskell-vim] or [Hasksyn]
 [vim-syntax-haskell-cabal]   | **no**   | **2012** | Cabal          | (legally) [Hasksyn] or [cabal.vim]
 [vim-syntax-shakespeare]     | MIT      | **2014** | Cassius, Hamlet, Julius, Lucius |
 [vim2hs]                     | **no**   |   2014   | Cabal, Cabal Config, Haskell, Heist, JMacro, Literate Haskell | (legally) [Hasksyn]
@@ -46,12 +46,12 @@ Haskell autoindentation
 =======================
 Name                    | License  | Updated  | Superseded by
 ----------------------- | -------- | -------- | ---------------------------------------------
-[haskell-vim]           | **no\*** |   2014   | (legally) [Hasksyn] or [vim-filetype-haskell]
-[haskell.vim--lilydjwg] | **no**   |   2013   | (legally) [Hasksyn] or [vim-filetype-haskell]
+[haskell-vim]           | BSD2     |   2014   |
+[haskell.vim--lilydjwg] | **no**   |   2013   | (legally) [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
 [hasksyn]               | BSD3     |   2013   |
-[indenthaskell.vim]     | **no**   | **2007** | (legally) [Hasksyn] or [vim-filetype-haskell]
+[indenthaskell.vim]     | **no**   | **2007** | (legally) [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
 [vim-filetype-haskell]  | MIT      | **2011** |
-[vim2hs]                | **no\*** |   2014   | (legally) [Hasksyn] or [vim-filetype-haskell]
+[vim2hs]                | **no\*** |   2014   | (legally) [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
 
 Haskell autocompletion
 ======================
