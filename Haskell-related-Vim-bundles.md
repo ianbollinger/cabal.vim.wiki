@@ -4,7 +4,7 @@ General/other
 Name                         | License  | Updated  | Type         | Requires          | Successor
 ---------------------------- | -------- | -------- | ------------ | ----------------- | ---------
 [Haskell-Cuteness]           | **no**   | **2009** |              |                   | ?
-[haskellmode-vim]            | **no\*** |   2014   | General      | GHC, Wget         | (legally) [Hasksyn] + [ghcmod-vim]
+[haskellmode-vim]            | **no\*** |   2014   | General      | GHC, Wget         | (legally) [ghcmod-vim]
 [nerdcommenter]              | WTFPL    |   2013   |              |                   |
 [mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |              | cabal, [nerdtree] | ?
 [Syntastic]                  | WTFPL    |   2014   | Syntax check | [ghc-mod], [hdevtools], [HLint], [cabal-install], scan |
