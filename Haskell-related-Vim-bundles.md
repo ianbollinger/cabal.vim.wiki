@@ -25,7 +25,7 @@ Name                         | License  | Updated  | Type           | Superseded
 [Haskell-Highlight-Enhanced] | **no**   | **2010** | Haskell        | (legally) [haskell-vim] or [Hasksyn]
 [haskell_syntax.vim]         | **no**   |   2013   | Haskell        | (legally) [haskell-vim] or [Hasksyn]
 [vim-syntax-haskell-cabal]   | **no**   | **2012** | Cabal          | (legally) [Hasksyn] or [cabal.vim]
-[vim-syntax-shakespeare]     | MIT      | **2014** | Cassius, Hamlet, Julius, Lucius |
+[vim-syntax-shakespeare]     | MIT      |   2014   | Cassius, Hamlet, Julius, Lucius |
 [vim2hs]                     | **no**   |   2014   | Cabal, Cabal Config, Haskell, Heist, JMacro, Literate Haskell | (legally) [Hasksyn]
 
 Tool integration
