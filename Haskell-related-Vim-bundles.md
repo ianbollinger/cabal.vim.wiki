@@ -91,12 +91,12 @@ Name              | License    | Updated  | Requires
 [hasktags]        | BSD3       |   2014   |
 [Hoogle]          | BSD3       |   2014   |
 [HLint]           | BSD3       |   2014   |
-[hdevtools]       | MIT        | **2012** | GHC
+[hdevtools]       | MIT        |   2014   | GHC
 [hsimport]        | BSD3       |   2014   | ?
-[lushtags]        | MIT        |   2011   |
+[lushtags]        | MIT        |   2013   |
 [pointfree]       | MIT\*\*    |   2014   |
 [pointful]        | BSD3       | **2009** |
-[stylish-haskell] | BSD3       |   2012   |
+[stylish-haskell] | BSD3       | **2012** |
 
 Footnotes
 =========
