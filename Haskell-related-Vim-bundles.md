@@ -8,7 +8,7 @@ Name                         | License  | Updated  | Type         | Requires    
 [nerdcommenter]              | WTFPL    |   2014 |              |                   |
 [mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |              | cabal, [nerdtree] | ?
 [Syntastic]                  | WTFPL    |   2014   | Syntax check | [ghc-mod], [hdevtools], [HLint], [cabal-install], scan |
-[vim-addon-haskell]          | **no**   | **2012** |              |                   | (legally) [cabal.vim] + [ghcmod-vim]
+[vim-addon-haskell]          | **no**   |   2014   |              |                   | (legally) [cabal.vim] + [ghcmod-vim]
 [vim-haskellConceal]         | BSD3†    |   2014   |              |                   |
 [vim-haskellFold]            | BSD3†    |   2014   | Folding .hs  |                   |
 [vim2hs]                     | **no\*** |   2014   | General      |                   | (legally) [Hasksyn]
