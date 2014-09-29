@@ -5,7 +5,7 @@ Name                         | License  | Updated  | Type         | Requires    
 ---------------------------- | -------- | -------- | ------------ | ----------------- | ---------
 [Haskell-Cuteness]           | **no**   | **2009** |              |                   | ?
 [haskellmode-vim]            | **no\*** |   2014   | General      | GHC, Wget         | (legally) [ghcmod-vim]
-[nerdcommenter]              | WTFPL    |   2013   |              |                   |
+[nerdcommenter]              | WTFPL    |   2014 |              |                   |
 [mbbx6spp/vim-haskell-cabal] | **no‡**  | **2011** |              | cabal, [nerdtree] | ?
 [Syntastic]                  | WTFPL    |   2014   | Syntax check | [ghc-mod], [hdevtools], [HLint], [cabal-install], scan |
 [vim-addon-haskell]          | **no**   | **2012** |              |                   | (legally) [cabal.vim] + [ghcmod-vim]
