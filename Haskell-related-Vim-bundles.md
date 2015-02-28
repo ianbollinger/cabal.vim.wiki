@@ -1,5 +1,5 @@
-General/other
-=============
+General and miscellaneous
+=========================
 
 Name                 | License  | Updated  | Type         | Requires          | Successor
 -------------------- | -------- | -------- | ------------ | ----------------- | ---------
@@ -7,7 +7,7 @@ Name                 | License  | Updated  | Type         | Requires          | 
 [haskellmode-vim]    | BSD3     |   2015   | General      | GHC, Wget         |
 [nerdcommenter]      | WTFPL    |   2014   |              |                   |
 [vim-haskell-cabal]  | **no‡**  | **2011** |              | cabal, [nerdtree] | ?
-[Syntastic]          | WTFPL    |   2014   | Syntax check | [ghc-mod], [hdevtools], [HLint], [cabal-install], scan |
+[Syntastic]          | WTFPL    |   2015   | Syntax check | [ghc-mod], [hdevtools], [HLint], [cabal-install], scan |
 [vim-addon-haskell]  | **no**   |   2014   |              |                   | [cabal.vim] + [ghcmod-vim]
 [vim-haskellConceal] | BSD3†    |   2014   |              |                   |
 [vim-haskellFold]    | BSD3†    |   2014   | Folding .hs  |                   |
