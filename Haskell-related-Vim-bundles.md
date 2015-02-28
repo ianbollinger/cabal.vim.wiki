@@ -20,13 +20,13 @@ Name                         | License  | Updated  | Type           | Superseded
 [alex.vim]                   | **no**   | **2010** | Alex           | ?
 [happy.vim]                  | **no**   | **2010** | Happy          | ?
 [hasksyn]                    | BSD3     |   2014   | Cabal, Haskell |
-[haskell-vim]                | BSD2     |   2014   | Haskell        |
+[haskell-vim]                | BSD2     |   2015   | Haskell        |
 [haskell.vim--Dusek]         | **no**   | **2009** | Haskell        | [haskell-vim] or [Hasksyn]
 [Haskell-Highlight-Enhanced] | **no**   | **2010** | Haskell        | [haskell-vim] or [Hasksyn]
-[haskell_syntax.vim]         | **no**   |   2013   | Haskell        | [haskell-vim] or [Hasksyn]
-[vim-syntax-haskell-cabal]   | **no**   | **2012** | Cabal          | [Hasksyn] or [cabal.vim]
-[vim-syntax-shakespeare]     | MIT      |   2014   | Cassius, Hamlet, Julius, Lucius |
-[vim2hs]                     | **no**   |   2014   | Cabal, Cabal Config, Haskell, Heist, JMacro, Literate Haskell | (legally) [Hasksyn]
+[haskell_syntax.vim]         | **no**   | **2013** | Haskell        | [haskell-vim] or [Hasksyn]
+[vim-syntax-haskell-cabal]   | **no**   |   2014   | Cabal          | [Hasksyn]
+[vim-syntax-shakespeare]     | MIT      |   2015   | Cassius, Hamlet, Julius, Lucius |
+[vim2hs]                     | **no**   |   2014   | Cabal, Cabal Config, Haskell, Heist, JMacro, Literate Haskell | [Hasksyn]
 
 Tool integration
 ================
