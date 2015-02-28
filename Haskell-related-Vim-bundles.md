@@ -63,8 +63,8 @@ Haskell code snippets
 =====================
 Name                  | License | Updated  | Requires
 --------------------- | ------- | -------- | -----------------------------------
-[neosnippet-snippets] | **no**  |   2014   | neosnippet
-[vim-snippets]        | MIT     |   2014   | Ultisnips or snipmate or neosnippet
+[neosnippet-snippets] | **no**  |   2015   | neosnippet
+[vim-snippets]        | MIT     |   2015   | Ultisnips or snipmate or neosnippet
 [xptemplate]          | **no**  |   2014   |
 
 Obsolete
@@ -79,21 +79,21 @@ Non-bundles
 ===========
 Name              | License | Updated | Requires
 ----------------- | ------- | ------- | -------------------------
-[haskell-vim-now] | MIT     | 2014    | vundle, tslime, [vimproc], supertab, [Syntastic], vim-fugitive, vim-extradite, nerdtree, vim-airline, ctrlp, [Tagbar], Align, Gundo, vim-commentary, tabular, [hasksyn], [vim-haskellConceal], [ghcmod-vim], [neco-ghc], [Twinside/vim-hoogle]
+[haskell-vim-now] | MIT     | 2015    | vundle, tslime, [vimproc], supertab, [Syntastic], vim-fugitive, vim-extradite, nerdtree, vim-airline, ctrlp, [Tagbar], Align, Gundo, vim-commentary, tabular, [hasksyn], [vim-haskellConceal], [ghcmod-vim], [neco-ghc], [Twinside/vim-hoogle]
 
 Haskell utilities used by bundles
 =================================
 
 Name              | License    | Updated  | Requires
 ----------------- | ---------- | -------- | ------------
-[codex]           | Apache-2.0 |   2014   |
+[codex]           | Apache-2.0 |   2015   |
 [ghc-mod]         | BSD3       |   2014   | GHC
 [hasktags]        | BSD3       |   2014   |
-[Hoogle]          | BSD3       |   2014   |
-[HLint]           | BSD3       |   2014   |
+[Hoogle]          | BSD3       |   2015   |
+[HLint]           | BSD3       |   2015   |
 [hdevtools]       | MIT        |   2014   | GHC
-[hsimport]        | BSD3       |   2014   | ?
-[lushtags]        | MIT        |   2013   |
+[hsimport]        | BSD3       |   2014   |
+[lushtags]        | MIT        | **2013** |
 [pointfree]       | MIT\*\*    |   2014   |
 [pointful]        | BSD3       | **2009** |
 [stylish-haskell] | BSD3       | **2012** |
