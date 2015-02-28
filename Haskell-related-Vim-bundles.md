@@ -46,12 +46,12 @@ Haskell autoindentation
 =======================
 Name                    | License  | Updated  | Superseded by
 ----------------------- | -------- | -------- | ---------------------------------------------
-[haskell-vim]           | BSD2     |   2014   |
-[haskell.vim--lilydjwg] | **no**   |   2013   | (legally) [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
+[haskell-vim]           | BSD2     |   2015   |
+[haskell.vim--lilydjwg] | **no**   | **2013** | [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
 [hasksyn]               | BSD3     |   2014   |
-[indenthaskell.vim]     | **no**   | **2007** | (legally) [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
+[indenthaskell.vim]     | **no**   | **2007** | [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
 [vim-filetype-haskell]  | MIT      | **2011** |
-[vim2hs]                | **no\*** |   2014   | (legally) [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
+[vim2hs]                | **no\*** |   2014   | [haskell-vim] or [Hasksyn] or [vim-filetype-haskell]
 
 Haskell autocompletion
 ======================
