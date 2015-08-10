@@ -34,7 +34,7 @@ Name                  | License  | Updated  | Tool        | Requires     | Super
 --------------------- | -------- | -------- | ----------- | ------------ | ----------------------
 [cumino]              | MIT      | **2012** | GHCi        | Python, Tmux |
 [dan-t/vim-hoogle]    | BSD3     |   2014   | [Hoogle]    |              |
-[ghcmod-vim]          | BSD3     |   2014   | [ghc-mod]   | [vimproc]    |
+[ghcmod-vim]          | BSD3     |   2015   | [ghc-mod]   | [vimproc]    |
 [lushtags]            | MIT      |   2013   | [lushtags]  | [Tagbar]     |
 [repl.vim]            | **no**   | **2011** | GHCi        |              | [cumino] or [SHIM]
 [SHIM]                | GPLv3    |   2013   | GHCi        | Ruby         |
